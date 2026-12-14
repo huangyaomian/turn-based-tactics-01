@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emberfall Banner — a turn-based tactics campaign</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14100d; height: 100%; overflow: hidden; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100vh; }
+  canvas { box-shadow: 0 12px 48px rgba(0,0,0,.65); border-radius: 6px; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<!-- Classic scripts (no modules) so the game also opens straight from a file:// URL. -->
+<script src="src/data.js"></script>
+<script src="src/rules.js"></script>
+<script src="src/state.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
